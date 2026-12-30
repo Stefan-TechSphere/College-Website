@@ -1,36 +1,42 @@
-# College Website Project
+# College Website / CTU Buddy
 
-Collaborative website built with three team members for a school project. This project involved using PHP and web development best practices to create a fully functional site.
+A collaborative academic web-development project created as part of my early IT studies. The team built a student-focused website with information pages, discussion functionality and shared learning resources.
 
-Welcome to Secret Agent Benjamin Sandwich CTU Buddy
+## Project overview
 
-This is the installation instructions to run the website locally.
-Step 1. Install Xamp or Wamp or any local host server program.
-Step 2. In this folder you will find a folder called "public_html"
-Step 3. Copy this folder into local server files (C://wamps64/www/....)
-Step 4. Open browser any browser
-Step 5. Type in localhost/public_html
+The repository contains a PHP-based website and supporting HTML, CSS and media assets. It was developed as a team exercise to practise web application structure, backend integration and collaboration using version control.
 
-The database and server will be setup and ready to go.
+## Technologies
 
-
-## Features
-- Team collaboration
-- Functional PHP backend
-- Clean frontend structure
-
-## Technologies Used
 - PHP
 - HTML
 - CSS
+- Local PHP development environment (originally intended for XAMPP or WAMP)
 
-## Lessons Learned
-- Teamwork and collaboration
-- Backend development with PHP
-- Project version control
+## Features represented in the repository
 
-## Status
-Completed
+- Student information and timetable pages
+- Discussion and messaging pages
+- Shared learning-resource pages
+- Login and registration pages
 
-## Contact
-Email: stefandb910@gmail.com
+## Running locally
+
+This is a historical academic project, not a maintained production application. The original repository includes PHP files and supporting assets, but the exact database and runtime requirements should be reviewed before attempting deployment.
+
+For a safe local review, use an isolated development environment and inspect the PHP configuration and authentication flows before exposing the application to a network.
+
+## Learning outcomes
+
+- Working collaboratively on a multi-page web project
+- Organising PHP, HTML and CSS files
+- Understanding basic authentication and form-handling flows
+- Using GitHub to preserve and share project work
+
+## Project status
+
+Completed academic project; retained as part of my development history.
+
+## Notes
+
+This repository may contain historical student or contributor material. Please treat it as an educational archive, not as a production-ready application. Personal information and third-party contributions should be reviewed before redistribution.
